@@ -1,5 +1,3 @@
-Welcome to the ESP8266-IoT-soldering wiki!
-
 ## Introduction
 2nd semester's little project to make a design of an amplifier that amplifies the output of a LM35 (-25C to 125C) and inputs to the microcontroller ESP8266, the design is soldered on a vero board. Also, the temperature is shown on website with minimum requirements. The code sent to ESP8266 is written in C programming language with commands of HTML.
 
