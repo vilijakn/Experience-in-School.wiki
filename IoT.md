@@ -14,5 +14,7 @@ This is the finished nodes with codes look:
 Using Python Flask a website has been created and data extracted from database and inserted into a map. Here are the project codes:
 [Project codes](https://github.com/vilijakn/ESP8266-IoT-soldering/tree/master/python%20flask%20html)
 
+[Video for visualization](https://youtu.be/dHH4ugcbPUM)
+
 The Pycom module has been running a project with to main programs, where one was for communicating with LoraWAN network (code from Pycom.io), and another for running the website with coordinates in map.
 ![](https://github.com/vilijakn/ESP8266-IoT-soldering/blob/master/map.PNG?raw=true)
