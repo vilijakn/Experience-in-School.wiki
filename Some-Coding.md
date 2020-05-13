@@ -12,3 +12,9 @@ The code for HTML website with PHP for turning the servo motor, running on Raspb
 [State machine](https://github.com/vilijakn/ESP8266-IoT-soldering/blob/master/state_machine.ino)
 
 [LED of bicycle](https://github.com/vilijakn/ESP8266-IoT-soldering/blob/master/LED_bicycle_light.ino)
+
+# Python, SQL
+
+[SQL python GUI](https://github.com/vilijakn/ESP8266-IoT-soldering/blob/master/SQLGUI.py)
+
+[Guess the capital quiz](https://github.com/vilijakn/ESP8266-IoT-soldering/blob/master/quiz.py)
