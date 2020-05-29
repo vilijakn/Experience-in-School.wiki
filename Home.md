@@ -1,6 +1,6 @@
 # Project 4, semester 3
 
-For this project my part was to develop a simple Managament Aaplocation for webshop owner to manage the inventory, database. I did this by using Tkinter, Python and SQL.
+For this project my part was to develop a simple Managament Application for webshop owner to manage the inventory, database. I did this by using Tkinter, Python and SQL.
 
 Here is the video of it:
 [Management Application](https://www.youtube.com/watch?v=s6L5RQQ47rs&fbclid=IwAR1YFD4jypOlqq-BLK2aSgpk86rjWi66iuy-1jUBFulTGKAKL19iptxOlj0)
