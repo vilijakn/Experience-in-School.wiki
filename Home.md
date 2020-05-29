@@ -1,4 +1,4 @@
-#Project 4, semester 3
+# Project 4, semester 3
 
 For this project my part was to develop a simple Managament Aaplocation for webshop owner to manage the inventory, database. I did this by using Tkinter, Python and SQL.
 
