@@ -1,3 +1,13 @@
+#Project 4, semester 3
+
+For this project my part was to develop a simple Managament Aaplocation for webshop owner to manage the inventory, database. I did this by using Tkinter, Python and SQL.
+
+Here is the video of it:
+[Management Application](https://www.youtube.com/watch?v=s6L5RQQ47rs&fbclid=IwAR1YFD4jypOlqq-BLK2aSgpk86rjWi66iuy-1jUBFulTGKAKL19iptxOlj0)
+
+and the code:
+[Python code](https://github.com/vilijakn/Experience-in-School/blob/master/GUI%20v3%20with%20address.py)
+
 # Introduction Project 1
 2nd semester's little project to make a design of an amplifier that amplifies the output of a LM35 (-25C to 125C) and inputs to the microcontroller ESP8266, the design is soldered on a vero board. Also, the temperature is shown on website with minimum requirements. The code sent to ESP8266 is written in C programming language with commands of HTML.
 
